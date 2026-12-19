@@ -41,7 +41,7 @@
 
 ## 玩家安裝教學（30 秒完成，免安裝任何開發環境）
 
-1. 先於 Steam 購買並安裝 *Gabriel Knight: Sins of the Fathers 20th Anniversary Edition*。
+1. **請務必先於 Steam 購買並安裝正版遊戲**：[Gabriel Knight: Sins of the Fathers 20th Anniversary Edition（Steam 商店頁）](https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/)。
 2. 前往本倉庫 **Releases** 頁面下載最新版 `GK1-TC-v1.0-beta.zip` 並解壓縮至任意資料夾。
 3. **雙擊執行 [`Install-GK1-TC.bat`](Install-GK1-TC.bat)**：
    - 自動偵測本機 Steam 遊戲安裝路徑（亦可手動貼上路徑）。
@@ -110,4 +110,4 @@ gabriel-knight-1-zh-tw/
 - **本專案程式碼與工具鏈**：採 [MIT License](LICENSE) 釋出（Copyright © 2026 Fullmetal451）。
 - **本專案繁體中文譯文、術語表與技術文件**：採 [CC BY-NC-SA 4.0](LICENSE-TRANSLATION) 釋出，限非商業用途共享，衍生改作須標示署名並以相同方式分享。
 - **第三方開源元件**：詳見 [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md)。
-- **版權聲明**：*Gabriel Knight: Sins of the Fathers 20th Anniversary Edition* 及其所有原版美術、音樂、引擎程式碼與原劇本之著作權歸其原權利人（Pinkerton Road / Phoenix Online Studios / Activision）所有。本專案為非官方免費社群中文化補丁，不提供亦不散佈任何官方原版遊戲檔案，使用本補丁前請支持購買正版遊戲。
+- **版權聲明**：*Gabriel Knight: Sins of the Fathers 20th Anniversary Edition* 及其所有原版美術、音樂、引擎程式碼與原劇本之著作權歸其原權利人（Pinkerton Road / Phoenix Online Studios / Activision）所有。本專案為非官方免費社群中文化補丁，不提供亦不散佈任何官方原版遊戲檔案，使用本補丁前請務必前往 [Steam 商店頁面](https://store.steampowered.com/app/262000/Gabriel_Knight_Sins_of_the_Fathers_20th_Anniversary_Edition/) 支持購買正版遊戲。
