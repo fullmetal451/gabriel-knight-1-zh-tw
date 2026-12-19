@@ -95,6 +95,8 @@ $mod.ImportReference([string].GetMethod('IsNullOrEmpty'))
 
 ## 第五章：9,291 句兩階段 AI 協作翻譯與品質治理工作流
 
+本專案採「**人類職業翻譯統籌（Fullmetal451）× GPT (Codex) × Gemini (Antigravity)**」多代理接力協作模式完成：前期由 GPT (Codex) 奠定 Unity 資產管線、母表架構與測試護欄，中後期由 Gemini (Antigravity) 推進多輪劇本翻譯審校、DLL IL 注入、36 張貼圖工程與 Steam 安裝器整合，全案關鍵語意與風格取捨則統一由 Fullmetal451 審定拍板。
+
 面對近萬句充滿 1993 年紐奧良俚語、雙關語、巫毒民俗、歷史考據與黑色幽默的劇本，單純丟給模型直翻必然出現人稱漂移、術語分裂與翻譯腔。本專案建立並落地了一套可審計的五步管線：
 
 1. **單一權威母表與不可變來源雜湊**：以 `gk1-dictionary-master.jsonl`（9,631 列）為唯一真相來源，透過 `source_hash` 鎖定所有原版欄位，安全合併前強制建立快照與回歸驗證。

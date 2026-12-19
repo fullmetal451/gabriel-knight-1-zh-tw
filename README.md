@@ -1,7 +1,8 @@
 # 《狩魔獵人：聖父之罪 20 週年紀念版》繁體中文化補丁
 
 > **Gabriel Knight: Sins of the Fathers 20th Anniversary Edition — Traditional Chinese (zh-TW) Localization Patch**  
-> **作者**：Fullmetal451 ｜ **版本**：`v1.0-beta` ｜ **適用平台**：Steam（Unity 5.4.3f1 / Build `2239025`）
+> **製作團隊**：Fullmetal451（統籌／職業翻譯審定）× GPT (Codex) × Gemini (Antigravity) 協力製作  
+> **版本**：`v1.0-beta` ｜ **適用平台**：Steam（Unity 5.4.3f1 / Build `2239025`）
 
 本專案為經典解謎冒險遊戲《狩魔獵人：聖父之罪 20 週年紀念版》之**繁體中文（台灣用語）完整中文化補丁與開源工具鏈**。  
 專案遵循**零原版遊戲檔案重散佈**原則：本倉庫與發布檔不含任何官方原版資產、原版劇本或原版底圖；所有修改均在玩家本機針對已購買之正版 Steam 檔案即時動態生成，並提供完整原版備份與一鍵無損還原。
@@ -92,6 +93,15 @@ gabriel-knight-1-zh-tw/
 ├── LICENSE-TRANSLATION            # CC BY-NC-SA 4.0（譯文與文件）
 └── THIRD_PARTY_LICENSES.md        # 第三方開源軟體與字型授權清單
 ```
+
+---
+
+## 製作與協力致謝
+
+本專案由 **Fullmetal451** 發起並擔任譯文總審定與專案統籌，結合 **GPT (Codex)** 與 **Gemini (Antigravity)** 兩套 AI 代理接力協力完成：
+- **Fullmetal451**：專案方向拍板、術語與角色語氣定調、全案紅／黃燈高難度雙關語與文化典故翻譯審定、實機驗證與截圖。
+- **GPT (Codex)**：前期逆向盤點、Unity 5.4 資產管線與單槽字型方案奠基、母表架構與自動化驗證腳本建置。
+- **Gemini (Antigravity)**：後段多輪全劇本兩階段翻譯與獨立審校、`Mono.Cecil` 角色名與全形冒號 IL 注入、36 張繁中貼圖製作與 XOR+GZip 差分安裝器整合。
 
 ---
 
