@@ -53,7 +53,7 @@
 - **雙擊執行 [`Uninstall-GK1-TC.bat`](Uninstall-GK1-TC.bat)**，系統將自動從 `_GK1_TC_Backup_Original\` 還原原始 3 檔並核驗 SHA-256。
 - 或隨時於 Steam 收藏庫對遊戲右鍵 →「內容」→「已安裝檔案」→「驗證遊戲檔案的完整性」恢復原版。
 
-> **目前版本提醒（`v1.0-beta`）**：所有資產寫入、36 張貼圖讀回雜湊、字型覆蓋率與 26 項 DLL IL 驗證皆已全綠通過；尚未在真實 Steam 實機全程通關 Day 1–10。如遊玩過程發現語意、斷行或 UI 顯示異常，歡迎透過 GitHub Issues 回報（建議附上截圖與對話句）。
+> **目前版本提醒（`v1.0-beta`）**：所有資產寫入、36 張貼圖讀回雜湊、字型覆蓋率與 26 項 DLL IL 驗證皆已全綠通過；尚未在真實 Steam 實機全程通關 Day 1–10。如遊玩過程發現錯別字、語意、斷行或 UI 顯示異常，歡迎直接填寫 **[問題回報表單（Google Forms，免登入即可填寫）](https://docs.google.com/forms/d/e/1FAIpQLSd-Wf3AbxseUbhlsveul4P9tvsgDUaO-b6jRmKfOkURzewnsA/viewform)** 或透過 [GitHub Issues](https://github.com/fullmetal451/gabriel-knight-1-zh-tw/issues) 回報！
 
 ---
 
