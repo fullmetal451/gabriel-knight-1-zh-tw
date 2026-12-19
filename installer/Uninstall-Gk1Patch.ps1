@@ -1,6 +1,6 @@
-﻿<#
+<#
 .SYNOPSIS
-    《狩魔獵人：聖父之罪 20 週年紀念版》繁體中文化補丁一鍵還原程式。
+    《狩魔獵人：父之罪 20 週年紀念版》繁體中文化補丁一鍵還原程式。
 .DESCRIPTION
     從 _GK1_TC_Backup_Original 完整還原原始 3 檔並核驗 SHA-256。
 #>
@@ -60,7 +60,7 @@ function Find-SteamGk1Directory {
 }
 
 Write-Host '====================================================================' -ForegroundColor Cyan
-Write-Host ' 《狩魔獵人：聖父之罪 20 週年紀念版》繁體中文化補丁 一鍵還原工具' -ForegroundColor Cyan
+Write-Host ' 《狩魔獵人：父之罪 20 週年紀念版》繁體中文化補丁 一鍵還原工具' -ForegroundColor Cyan
 Write-Host '====================================================================' -ForegroundColor Cyan
 
 if ([string]::IsNullOrWhiteSpace($GameDir)) {

@@ -1,6 +1,6 @@
-﻿<#
+<#
 .SYNOPSIS
-    《狩魔獵人：聖父之罪 20 週年紀念版》（Gabriel Knight: Sins of the Fathers 20th Anniversary Edition）
+    《狩魔獵人：父之罪 20 週年紀念版》（Gabriel Knight: Sins of the Fathers 20th Anniversary Edition）
     繁體中文化補丁一鍵安裝程式（相容 Windows 內建 PowerShell 5.1 與 PowerShell 7）。
 .DESCRIPTION
     作者：Fullmetal451
@@ -438,7 +438,7 @@ function Invoke-SpeakerDllPatch {
 # Main Execution Flow
 # =============================================================================
 Write-Host '====================================================================' -ForegroundColor Cyan
-Write-Host ' 《狩魔獵人：聖父之罪 20 週年紀念版》繁體中文化補丁 v1.0-beta' -ForegroundColor Cyan
+Write-Host ' 《狩魔獵人：父之罪 20 週年紀念版》繁體中文化補丁 v1.0-beta' -ForegroundColor Cyan
 Write-Host '  Author: Fullmetal451 | Code: MIT | Translation: CC BY-NC-SA 4.0' -ForegroundColor DarkCyan
 Write-Host '====================================================================' -ForegroundColor Cyan
 
