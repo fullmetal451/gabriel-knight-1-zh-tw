@@ -1,0 +1,19 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+
+# Never commit original or patched game files
+*.assets
+*.assets.resS
+GK1.exe
+Assembly-CSharp*.dll
+mscorlib.dll
+_GK1_TC_Backup_Original/
+
+# Build / test scratch
+_tmp_*
+*.bak
+*.zip

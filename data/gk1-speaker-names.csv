@@ -1,0 +1,56 @@
+raw_name,dictionary_key,display_zh_tw,notes
+Ambulance,SPEAKER_Ambulance,救護單位,傑克遜廣場緊急無線電
+Artist,SPEAKER_Artist,畫家,傑克遜廣場街頭畫家（GK-04687）
+Band Member,SPEAKER_Band Member,樂團成員,傑克遜廣場爵士樂團成員
+Bartender,SPEAKER_Bartender,酒保,拿破崙之家酒保（GK-04799）
+Bass Player,SPEAKER_Bass Player,貝斯手,傑克遜廣場爵士樂團貝斯手
+Bonaparte,SPEAKER_Bonaparte,波拿巴,角色資產（resources.assets）
+Bruiser,SPEAKER_Bruiser,壯漢,傑克遜廣場壯漢（GK-05797）
+Bruno,SPEAKER_Bruno,布魯諾,畫商布魯諾（GK-00734）
+Butler,SPEAKER_Butler,管家,蓋迪宅邸管家（GK-04320）
+Castro,SPEAKER_Castro,卡斯楚,卡佐諾夫人的愛犬（術語表）
+Cazaunoux,SPEAKER_Cazaunoux,卡佐諾夫人,電話對話顯示名（對應 Madame Cazaunoux）
+Crash,SPEAKER_Crash,克拉許,巫毒線人克拉許（術語表）
+Dispatch,SPEAKER_Dispatch,勤務中心,警用無線電調度台（GK-05803）
+Dog,SPEAKER_Dog,小狗,街頭或宅邸狗隻
+Dr John,SPEAKER_Dr John,約翰博士,約翰博士（GK-04426；遊戲資產無句點）
+Dr. John,SPEAKER_Dr. John,約翰博士,約翰博士（含句點防呆別名）
+Driver,SPEAKER_Driver,司機,非洲吉普車司機（GK-04073）
+Frick,SPEAKER_Frick,弗里克,停屍間法醫助手弗里克（術語表）
+Gabriel,SPEAKER_Gabriel,蓋布瑞爾,主角蓋布瑞爾・奈特（術語表）
+Gabriel TalkingHead,SPEAKER_Gabriel TalkingHead,蓋布瑞爾,特寫鏡頭角色資產
+Gerde,SPEAKER_Gerde,葛德,里特堡管家葛德（術語表）
+Grace,SPEAKER_Grace,葛蕾絲,聖喬治書店助手葛蕾絲（術語表）
+Grandma Knight,SPEAKER_Grandma Knight,奈特奶奶,蓋布瑞爾的奶奶（GK-04394）
+Hot Dog Vendor,SPEAKER_Hot Dog Vendor,熱狗攤販,傑克遜廣場熱狗攤販（GK-04724）
+Leonard,SPEAKER_Leonard,李奧納德,場景角色（level38）
+Madame Cazaunoux,SPEAKER_Madame Cazaunoux,卡佐諾夫人,卡佐諾夫人（術語表）
+Madame Lorelei,SPEAKER_Madame Lorelei,羅蕾萊夫人,羅蕾萊夫人（術語表）
+Madame Moonbeam,SPEAKER_Madame Moonbeam,月光夫人,瑪真塔・月光夫人（GK-04790）
+Malia,SPEAKER_Malia,瑪莉亞,瑪莉亞・蓋迪（GK-04475）
+Man,SPEAKER_Man,男子,一般男性 NPC（GK-04183）
+Markus,SPEAKER_Markus,馬庫斯,馬庫斯（術語表）
+Mosely,SPEAKER_Mosely,莫斯利,富蘭克林・莫斯利警探（術語表）
+Motorcycle Cop,SPEAKER_Motorcycle Cop,機車警官,傑克遜廣場騎機車的警察
+Narrator,SPEAKER_Narrator,旁白,旁白（使用者指定顯示「旁白：」）
+Officer,SPEAKER_Officer,警官,一般警官（GK-04867）
+Officer Franks,SPEAKER_Officer Franks,法蘭克斯警官,警察局櫃台警官（術語表）
+Operator,SPEAKER_Operator,接線員,電話接線語音（GK-00643）
+Pedestrian,SPEAKER_Pedestrian,路人,法國區路人
+Priest,SPEAKER_Priest,神父,聖路易主教座堂神父
+Prof. Hartridge,SPEAKER_Prof. Hartridge,哈特里奇教授,杜蘭大學哈特里奇教授（GK-00508）
+Professor Hartridge,SPEAKER_Professor Hartridge,哈特里奇教授,哈特里奇教授（完整稱謂防呆別名）
+RadaDrummer,SPEAKER_RadaDrummer,拉達鼓手,拉達鼓手（GK-00544）
+Receptionist,SPEAKER_Receptionist,接待員,肯瓊小動物診所接待員（GK-00657）
+Sam,SPEAKER_Sam,山姆,拿破崙之家老顧客山姆（GK-04820）
+Squirrel,SPEAKER_Squirrel,松鼠,公園／樹上松鼠
+Tap Dancer,SPEAKER_Tap Dancer,踢踏舞者,傑克遜廣場踢踏舞者（GK-04746）
+Tetelo,SPEAKER_Tetelo,泰特羅,泰特羅（術語表）
+Travel Agent,SPEAKER_Travel Agent,旅行社專員,C 遊世界旅行社專員
+Tutorial,SPEAKER_Tutorial,教學,教學提示前綴（SubtitleEvent 與 PosMGXInventoryWindow）
+Unhappy Man,SPEAKER_Unhappy Man,鬱悶男子,拿破崙之家鬱悶男子（GK-04826）
+Watchman,SPEAKER_Watchman,守墓人,聖路易墓園守墓人（GK-04962）
+Willy,SPEAKER_Willy,威利,迪克西蘭藥局老闆威利（GK-05135）
+Wolfgang,SPEAKER_Wolfgang,沃夫岡,沃夫岡叔公（術語表）
+Wolfgang Ritter,SPEAKER_Wolfgang Ritter,沃夫岡・里特,沃夫岡・里特全名（術語表）
+Woman,SPEAKER_Woman,女子,一般女性 NPC（GK-04735）
